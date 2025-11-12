@@ -1,1 +1,260 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Humairoh</title>
+    <meta name="description" content="Portofolio Humairoh, siswa SMK yang siap berkarir profesional.">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4973e8;
+            --accent: #f7b731;
+            --bg: #f6f8fa;
+            --white: #fff;
+            --text: #19222d;
+            --muted: #6c7a89;
+            --shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            background: var(--white);
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(100deg, var(--primary) 60%, var(--accent));
+            color: var(--white);
+            padding: 32px 36px;
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--white);
+            margin-right: 32px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            background: var(--white);
+        }
+
+        .bio h1 {
+            margin: 0 0 12px 0;
+            font-size: 2.4rem;
+            font-weight: 700;
+        }
+
+        .bio h2 {
+            margin: 0 0 10px 0;
+            font-weight: 400;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            opacity: 0.92;
+        }
+
+        .bio p {
+            margin: 0;
+            opacity: 0.96;
+        }
+
+        main {
+            padding: 36px;
+        }
+
+        section:not(:last-child) {
+            margin-bottom: 36px;
+        }
+
+        h3 {
+            color: var(--primary);
+            margin-top: 0;
+            margin-bottom: 16px;
+            border-left: 5px solid var(--accent);
+            padding-left: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .skills, .contact-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 22px;
+            padding: 0;
+            list-style: none;
+            margin: 0;
+        }
+
+        .skills li {
+            background: var(--bg);
+            color: var(--primary);
+            padding: 7px 16px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            border: 1px solid #e3e7ed;
+            box-shadow: 0 1px 2px rgba(73,115,232,0.05);
+            margin: 0;
+        }
+
+        .timeline {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-left: 3px solid var(--primary);
+        }
+
+        .timeline li {
+            margin-bottom: 22px;
+            position: relative;
+            padding-left: 18px;
+        }
+
+        .timeline li:before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: -10px;
+            width: 13px;
+            height: 13px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 3px solid var(--white);
+            box-shadow: 0 0 0 3px var(--bg);
+        }
+        .timeline li:last-child {
+            margin-bottom: 0;
+        }
+        .timeline .year {
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .contact-list li {
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            color: var(--text);
+        }
+        .contact-list svg {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            fill: var(--primary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px 0 16px 0;
+            color: var(--muted);
+            background: none;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 635px) {
+            .container { margin: 0; border-radius: 0; }
+            header { flex-direction: column; text-align: center; padding: 28px 15px;}
+            .profile-img { margin: 0 0 18px 0; }
+            main { padding: 22px 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <!-- Ganti src foto dengan foto profilmu -->
+            <img src="https://ui-avatars.com/api/?name=Humairoh&background=4973e8&color=fff&size=200" alt="Foto Humairoh" class="profile-img">
+            <div class="bio">
+                <h1>Humairoh</h1>
+                <h2>Siswa SMK | Calon Profesional Muda</h2>
+                <p>
+                    Saya siswa SMK yang memiliki semangat belajar tinggi, siap berkembang dan berkarir di dunia kerja.<br>
+                    Menguasai dasar-dasar pemrograman dan desain web serta aktif mengikuti kegiatan dan lomba terkait teknologi.<br>
+                    Berkomitmen untuk selalu memberikan yang terbaik di setiap kesempatan.
+                </p>
+            </div>
+        </header>
+        <main>
+            <section>
+                <h3>Keahlian</h3>
+                <ul class="skills">
+                    <li>HTML & CSS</li>
+                    <li>JavaScript Dasar</li>
+                    <li>Bootstrap</li>
+                    <li>Desain Grafis (Canva)</li>
+                    <li>Microsoft Office</li>
+                    <li>Public Speaking</li>
+                    <li>Kerja Tim</li>
+                    <li>Komunikasi</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Riwayat Pendidikan</h3>
+                <ul class="timeline">
+                    <li>
+                        <span class="year">2022 - 2025</span> <br>
+                        <strong>SMK Negeri Contoh</strong> – Jurusan Rekayasa Perangkat Lunak
+                    </li>
+                    <li>
+                        <span class="year">2019 - 2022</span><br>
+                        <strong>SMP Negeri Contoh</strong>
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h3>Pengalaman</h3>
+                <ul class="timeline">
+                    <li>
+                        <span class="year">2024</span> <br>
+                        <strong>Prakerin di PT. Teknologi Indonesia</strong><br>
+                        Membantu pengembangan website internal perusahaan serta pembuatan desain presentasi.
+                    </li>
+                    <li>
+                        <span class="year">2023</span> <br>
+                        <strong>Juara 2 Lomba Web Design SMK Kota</strong>
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h3>Kontak</h3>
+                <ul class="contact-list">
+                    <li>
+                        <svg viewBox="0 0 24 24"><path d="M21 8.309c0-.86-.48-1.69-1.19-2.13l-7-4.097a2.504 2.504 0 0 0-2.62 0l-7 4.096A2.485 2.485 0 0 0 3 8.309V18.5C3 19.329 3.671 20 4.5 20h15c.829 0 1.5-.671 1.5-1.5V8.309zm-8.318-3.154a.5.5 0 0 1 .636 0l7 4.096a.482.482 0 0 1 .182.388v.242l-7.5 4.391-7.5-4.391v-.242a.482.482 0 0 1 .182-.388l7-4.096zM20 18.5a.5.5 0 0 1-.5.5h-15a.5.5 0 0 1-.5-.5v-7.043l7.308 4.282a1.502 1.502 0 0 0 1.384 0l7.308-4.282V18.5z"></path></svg>
+                        humairoh@email.com
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.07 15.07 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1c-9.39 0-17-7.61-17-17a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"></path></svg>
+                        0812-3456-7890
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24"><path d="M22 4.01c0-1.105-.895-2-2-2h-16c-1.105 0-2 .895-2 2v16c0 1.105.895 2 2 2h16c1.105 0 2-.895 2-2v-16zm-11.982 13.654v-8.319l7.293-3.337v1.785l-5.636 2.581v7.29l-1.657-.289zm-8.018-13.654c0-.552.447-1 1-1h16c.553 0 1 .448 1 1v16c0 .552-.447 1-1 1h-16c-.553 0-1-.448-1-1v-16zm16 2h-16v16h16v-16zm-7.5 13a5.5 5.5 0 1 1 0-11 5.5 5.5 0 0 1 0 11zm0-10a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z"></path></svg>
+                        @instagram_humairoh
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <footer>
+            &copy; 2025 Humairoh. Dibuat dengan ❤️ untuk masa depan profesional.
+        </footer>
+    </div>
+</body>
+</html>
